@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW1 Keyboard</title>
+</head>
+<body>
+<button>Click to Enable Audio</button>
+
+<label for="waveform">Waveform: </label>
+<select id="waveform">
+    <option value="sine">Sine</option>
+    <option value="sawtooth">Sawtooth</option>
+    <option value="square">Square</option>
+</select>
+
+<div style="display: flex; align-items: center;">
+<span id="octave-display" style="margin-left: 20px;">Octave: +0</span>
+<span style="margin-left: 10px; color: gray;">(Up/down arrows to shift. Try to stay within -3 and +3 octaves for best sound quality!)</span>
+</div>
+
+</body>
+<script src="main.js"></script>
+
+</html>
